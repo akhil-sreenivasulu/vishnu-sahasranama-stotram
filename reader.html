@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishnu Sahasranama Reader</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="reader">
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar"></aside>
+      <main class="main-panel">
+        <section class="control-bar">
+          <div class="top-strip">
+            <a class="secondary-link button-link" href="index.html">Back to Home</a>
+            <button class="secondary-link button-link" id="sidebarToggle" type="button">
+              Toggle Sections
+            </button>
+          </div>
+        </section>
+
+        <section class="chapter-summary-card">
+          <div class="chapter-summary-head">
+            <div>
+              <p class="eyebrow" id="sectionEyebrow">Section</p>
+              <h1 id="entryTitle">Loading...</h1>
+              <p class="chapter-summary" id="sectionSummary"></p>
+              <div class="chapter-meta" id="entryMeta"></div>
+            </div>
+            <div class="hero-art hero-art-circle">
+              <img id="heroImage" src="assets/images/vishnu.jpg" alt="Lord Vishnu artwork" />
+            </div>
+          </div>
+        </section>
+
+        <section class="dropdown-nav-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Navigate</p>
+              <h2>Jump by Section and Verse</h2>
+            </div>
+          </div>
+          <div class="dropdown-grid">
+            <label>
+              <span>Section</span>
+              <select id="sectionSelect"></select>
+            </label>
+            <label>
+              <span>Entry</span>
+              <select id="entrySelect"></select>
+            </label>
+          </div>
+        </section>
+
+        <section class="player-card">
+          <div class="verse-rail" id="entryNav"></div>
+        </section>
+
+        <section class="shloka-card">
+          <p class="eyebrow">Sanskrit</p>
+          <pre class="verse-text" id="sanskritText"></pre>
+          <p class="eyebrow">Transliteration</p>
+          <pre class="transliteration-text" id="transliterationText"></pre>
+        </section>
+
+        <section class="meaning-grid">
+          <article class="shloka-card">
+            <p class="eyebrow">Meaning</p>
+            <div class="meaning-block">
+              <p id="meaningText"></p>
+            </div>
+          </article>
+
+          <article class="shloka-card">
+            <p class="eyebrow">Name Meanings</p>
+            <ol class="names-list" id="namesList"></ol>
+            <p class="placeholder-text" id="namesEmpty">
+              This entry uses a prose explanation instead of individual name glosses.
+            </p>
+          </article>
+        </section>
+
+        <section class="jump-grid-wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Current Section</p>
+              <h2 id="jumpHeading">Jump Within This Section</h2>
+            </div>
+          </div>
+          <div class="jump-grid" id="jumpGrid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
